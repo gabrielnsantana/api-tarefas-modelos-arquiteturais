@@ -1,0 +1,9 @@
+package com.example.tarefas;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class TarefasApplication {
+	public static void SpringApplication.run(TarefasApplication.class, args);
+}
